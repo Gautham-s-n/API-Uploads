@@ -1,0 +1,6 @@
+{
+  "defaultTheme": "dark",
+  "defaultWorkers": 5,
+  "defaultRetryLimit": 3,
+  "defaultRetryDelay": 2
+}

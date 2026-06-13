@@ -1,0 +1,8 @@
+[
+  {
+    "id": "default",
+    "name": "BeeForce Lab Tech",
+    "baseUrl": "https://saas-beeforce.labour.tech",
+    "basicAuth": "Basic ZXh0ZXJuYWwtY2xpZW50Ojg1dDQkS2JTWmtWRHNCdUQ="
+  }
+]
